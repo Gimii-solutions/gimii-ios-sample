@@ -57,7 +57,7 @@ and embedder behavior before testing another environment.
 | Accept full consent directly in the CMP | The initial Gimii pop-in is bypassed |
 | Select a charity | Complete any follow-up CMP step, observe the thank-you screen, then verify persisted attribution |
 | Load a new ad request after persistence | `gimii`, `gimii-asso`, and `gimii-cr` are attached using `Gimii.applyGimiiTargeting(to:)` |
-| Enter a reminder flow when eligible | Verify minimization and touch pass-through in transparent regions |
+| Enter a reminder flow when eligible | Verify the reminder opens and the configured close button dismisses it |
 | Open privacy preferences or refuse | Verify the expected notice/pop-in dismissal |
 
 The sample's first banner can be built before charity selection. It does not
